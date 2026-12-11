@@ -46,3 +46,6 @@ CREATE TABLE capitulo (
     resumo TEXT,
     id_livro INTEGER NOT NULL REFERENCES livro (id) ON DELETE CASCADE
 );
+
+-- Comando para criação do DB: psql -h localhost -U postgres -d biblioteca -f banco.sql
+-- Comando para verificação do DB: \dt
