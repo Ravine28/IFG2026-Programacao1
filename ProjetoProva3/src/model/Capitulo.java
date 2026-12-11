@@ -1,3 +1,4 @@
+package model;
 /**
  * Composição: um capítulo só existe dentro de um livro (lista "capitulos" na
  * classe Livro). Não possui tela de cadastro independente na TelaPrincipal.
