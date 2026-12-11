@@ -516,7 +516,7 @@ public class TelaLivro extends JFrame {
             return;
         }
 
-        new TelaCapitulos(this, livroSelecionado).setVisible(true);
+        new TelaCapitulo(this, livroSelecionado).setVisible(true);
     }
 
     private void carregarCapitulos() {
