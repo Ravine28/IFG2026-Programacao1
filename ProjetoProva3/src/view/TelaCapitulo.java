@@ -22,11 +22,11 @@ import model.Livro;
  * Popup modal de visualização da composição: recebe o Livro dono e busca no
  * PostgreSQL apenas os capítulos vinculados ao seu id_livro.
  */
-public class TelaCapitulos extends JDialog {
+public class TelaCapitulo extends JDialog {
 
     private DefaultTableModel modeloTabela;
 
-    public TelaCapitulos(JFrame dono, Livro livro) {
+    public TelaCapitulo(JFrame dono, Livro livro) {
         super(dono, "Capítulos do livro", true);
         setSize(620, 340);
         setLayout(null);
